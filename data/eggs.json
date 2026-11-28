@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-28T01:33:07+00:00",
+  "generated": "2026-11-28T23:49:23+00:00",
   "window": "last 10 days of public new-domain registrations",
-  "count": 29,
+  "count": 30,
   "eggs": [
     {
       "domain": "ansible2shell.com",
@@ -24,8 +24,8 @@
       "score": 100,
       "why": "shell-pattern",
       "tech": null,
-      "title": "",
-      "status": "quiet"
+      "title": "\uc5ec\ub7ec\ubd84\uc758 \ubc29\ubb38\uc744 \ud658\uc601\ud569\ub2c8\ub2e4.",
+      "status": "stirring"
     },
     {
       "domain": "ecdsa2shell.com",
