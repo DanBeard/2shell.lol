@@ -1,31 +1,23 @@
 {
-  "generated": "2026-12-01T08:38:41+00:00",
+  "generated": "2026-12-02T15:13:03+00:00",
   "window": "last 10 days of public new-domain registrations",
-  "count": 30,
+  "count": 14,
   "eggs": [
     {
-      "domain": "ansible2shell.com",
+      "domain": "aleks2shell.com",
       "score": 100,
       "why": "shell-pattern",
       "tech": null,
-      "title": "AI Pentesting for Continuous Vulnerability Management | Faraday",
-      "status": "stirring"
+      "title": "aleks2shell \u00b7 CVE-2010-60001",
+      "status": "cracking"
     },
     {
-      "domain": "aspnet2shell.com",
+      "domain": "chrome2shell.com",
       "score": 100,
       "why": "shell-pattern",
       "tech": null,
       "title": "",
       "status": "quiet"
-    },
-    {
-      "domain": "av2shell.com",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": null,
-      "title": "\uc5ec\ub7ec\ubd84\uc758 \ubc29\ubb38\uc744 \ud658\uc601\ud569\ub2c8\ub2e4.",
-      "status": "stirring"
     },
     {
       "domain": "ecdsa2shell.com",
@@ -36,52 +28,12 @@
       "status": "quiet"
     },
     {
-      "domain": "erlang2shell.com",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": null,
-      "title": "AI Pentesting for Continuous Vulnerability Management | Faraday",
-      "status": "stirring"
-    },
-    {
-      "domain": "haskell2shell.com",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": null,
-      "title": "AI Pentesting for Continuous Vulnerability Management | Faraday",
-      "status": "stirring"
-    },
-    {
-      "domain": "java2shell.io",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": "java",
-      "title": "Archive | Java2Shell | Oracle Java Security Response",
-      "status": "stirring"
-    },
-    {
       "domain": "k3s2shell.com",
       "score": 100,
       "why": "shell-pattern",
       "tech": null,
       "title": "",
       "status": "quiet"
-    },
-    {
-      "domain": "kibana2shell.com",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": null,
-      "title": "AI Pentesting for Continuous Vulnerability Management | Faraday",
-      "status": "stirring"
-    },
-    {
-      "domain": "langchain2shell.com",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": null,
-      "title": "AI Pentesting for Continuous Vulnerability Management | Faraday",
-      "status": "stirring"
     },
     {
       "domain": "login2shell.com",
@@ -92,22 +44,6 @@
       "status": "quiet"
     },
     {
-      "domain": "memcached2shell.com",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": null,
-      "title": "AI Pentesting for Continuous Vulnerability Management | Faraday",
-      "status": "stirring"
-    },
-    {
-      "domain": "mlflow2shell.com",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": null,
-      "title": "AI Pentesting for Continuous Vulnerability Management | Faraday",
-      "status": "stirring"
-    },
-    {
       "domain": "munson2shell.com",
       "score": 100,
       "why": "shell-pattern",
@@ -116,39 +52,7 @@
       "status": "stirring"
     },
     {
-      "domain": "nginx4shell.com",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": "nginx",
-      "title": "",
-      "status": "quiet"
-    },
-    {
       "domain": "ntp2shell.com",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": null,
-      "title": "",
-      "status": "quiet"
-    },
-    {
-      "domain": "openssh2shell.com",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": "openssh",
-      "title": "AI Pentesting for Continuous Vulnerability Management | Faraday",
-      "status": "stirring"
-    },
-    {
-      "domain": "perl2shell.com",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": null,
-      "title": "AI Pentesting for Continuous Vulnerability Management | Faraday",
-      "status": "stirring"
-    },
-    {
-      "domain": "perl4shell.com",
       "score": 100,
       "why": "shell-pattern",
       "tech": null,
@@ -172,14 +76,6 @@
       "status": "quiet"
     },
     {
-      "domain": "smb2shell.com",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": null,
-      "title": "AI Pentesting for Continuous Vulnerability Management | Faraday",
-      "status": "stirring"
-    },
-    {
       "domain": "swarm2shell.org",
       "score": 100,
       "why": "shell-pattern",
@@ -188,12 +84,36 @@
       "status": "quiet"
     },
     {
-      "domain": "tencent2shell.com",
+      "domain": "toaster2shell.com",
       "score": 100,
       "why": "shell-pattern",
       "tech": null,
-      "title": "\u817e\u8baf\u63a7\u80a1(HK0700)\u4e2a\u80a1\u8d44\u91d1\u6d41\u5411\u67e5\u8be2_\u4e2a\u80a1\u884c\u60c5_\u540c\u82b1\u987a\u8d22\u7ecf",
+      "title": "Toaster2Shell (CVE-2026-CRUMB)",
+      "status": "cracking"
+    },
+    {
+      "domain": "everything2shell.us",
+      "score": 90,
+      "why": "shell-pattern",
+      "tech": null,
+      "title": "Everything2Shell: the last vulnerability name you will ever need",
+      "status": "cracking"
+    },
+    {
+      "domain": "apipipe.dev",
+      "score": 70,
+      "why": "genre-suffix",
+      "tech": "api",
+      "title": "Api Pipe",
       "status": "stirring"
+    },
+    {
+      "domain": "goleak.click",
+      "score": 60,
+      "why": "genre-suffix",
+      "tech": "go",
+      "title": "",
+      "status": "quiet"
     }
   ],
   "note": "Egg shells: brand-shaped domains, registered but not yet hatched. Squatters or researchers \u2014 the incubator does not judge. Statuses: quiet (no site), parking (squatter holding pen), stirring (site says something), cracking (vuln language \u2014 about to hatch)."
