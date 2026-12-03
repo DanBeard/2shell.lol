@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-02T15:13:03+00:00",
+  "generated": "2026-12-03T19:44:18+00:00",
   "window": "last 10 days of public new-domain registrations",
-  "count": 14,
+  "count": 9,
   "eggs": [
     {
       "domain": "aleks2shell.com",
@@ -20,52 +20,12 @@
       "status": "quiet"
     },
     {
-      "domain": "ecdsa2shell.com",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": null,
-      "title": "",
-      "status": "quiet"
-    },
-    {
-      "domain": "k3s2shell.com",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": null,
-      "title": "",
-      "status": "quiet"
-    },
-    {
-      "domain": "login2shell.com",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": null,
-      "title": "",
-      "status": "quiet"
-    },
-    {
-      "domain": "munson2shell.com",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": null,
-      "title": "munson2shell",
-      "status": "stirring"
-    },
-    {
       "domain": "ntp2shell.com",
       "score": 100,
       "why": "shell-pattern",
       "tech": null,
       "title": "",
       "status": "quiet"
-    },
-    {
-      "domain": "quantum2shell.com",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": null,
-      "title": "RPISEC | Computer security club at Rensselaer Polytechnic Institute.",
-      "status": "stirring"
     },
     {
       "domain": "really2shell.com",
