@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-03T19:44:18+00:00",
+  "generated": "2026-12-05T01:05:42+00:00",
   "window": "last 10 days of public new-domain registrations",
-  "count": 9,
+  "count": 10,
   "eggs": [
     {
       "domain": "aleks2shell.com",
@@ -20,12 +20,20 @@
       "status": "quiet"
     },
     {
-      "domain": "ntp2shell.com",
+      "domain": "math2shell.io",
       "score": 100,
       "why": "shell-pattern",
       "tech": null,
-      "title": "",
-      "status": "quiet"
+      "title": "AHA!",
+      "status": "stirring"
+    },
+    {
+      "domain": "plc2shell.com",
+      "score": 100,
+      "why": "shell-pattern",
+      "tech": null,
+      "title": "PLC2Shell: Pre-Auth RCE in CODESYS Control Runtime | Limes Security",
+      "status": "cracking"
     },
     {
       "domain": "really2shell.com",
