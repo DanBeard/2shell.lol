@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-05T01:05:42+00:00",
+  "generated": "2026-12-06T00:18:42+00:00",
   "window": "last 10 days of public new-domain registrations",
-  "count": 10,
+  "count": 11,
   "eggs": [
     {
       "domain": "aleks2shell.com",
@@ -58,6 +58,14 @@
       "tech": null,
       "title": "Toaster2Shell (CVE-2026-CRUMB)",
       "status": "cracking"
+    },
+    {
+      "domain": "telnet2shell.xyz",
+      "score": 95,
+      "why": "shell-pattern",
+      "tech": null,
+      "title": "telnet2shell.xyz \u2014 Coming Soon",
+      "status": "stirring"
     },
     {
       "domain": "everything2shell.us",
