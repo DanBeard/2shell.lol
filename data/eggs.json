@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-06T00:18:42+00:00",
+  "generated": "2026-12-07T00:25:10+00:00",
   "window": "last 10 days of public new-domain registrations",
-  "count": 11,
+  "count": 9,
   "eggs": [
     {
       "domain": "aleks2shell.com",
@@ -20,6 +20,14 @@
       "status": "quiet"
     },
     {
+      "domain": "django4shell.net",
+      "score": 100,
+      "why": "shell-pattern",
+      "tech": "django",
+      "title": "Django4Shell | Upwind",
+      "status": "stirring"
+    },
+    {
       "domain": "math2shell.io",
       "score": 100,
       "why": "shell-pattern",
@@ -34,22 +42,6 @@
       "tech": null,
       "title": "PLC2Shell: Pre-Auth RCE in CODESYS Control Runtime | Limes Security",
       "status": "cracking"
-    },
-    {
-      "domain": "really2shell.com",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": null,
-      "title": "",
-      "status": "quiet"
-    },
-    {
-      "domain": "swarm2shell.org",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": null,
-      "title": "",
-      "status": "quiet"
     },
     {
       "domain": "toaster2shell.com",
@@ -74,14 +66,6 @@
       "tech": null,
       "title": "Everything2Shell: the last vulnerability name you will ever need",
       "status": "cracking"
-    },
-    {
-      "domain": "apipipe.dev",
-      "score": 70,
-      "why": "genre-suffix",
-      "tech": "api",
-      "title": "Api Pipe",
-      "status": "stirring"
     },
     {
       "domain": "goleak.click",
