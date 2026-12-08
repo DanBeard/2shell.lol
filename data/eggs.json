@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-07T00:25:10+00:00",
+  "generated": "2026-12-08T06:09:41+00:00",
   "window": "last 10 days of public new-domain registrations",
-  "count": 9,
+  "count": 10,
   "eggs": [
     {
       "domain": "aleks2shell.com",
@@ -28,6 +28,14 @@
       "status": "stirring"
     },
     {
+      "domain": "encryption2shell.com",
+      "score": 100,
+      "why": "shell-pattern",
+      "tech": null,
+      "title": "",
+      "status": "quiet"
+    },
+    {
       "domain": "math2shell.io",
       "score": 100,
       "why": "shell-pattern",
@@ -44,6 +52,14 @@
       "status": "cracking"
     },
     {
+      "domain": "rmm2shell.com",
+      "score": 100,
+      "why": "shell-pattern",
+      "tech": null,
+      "title": "",
+      "status": "quiet"
+    },
+    {
       "domain": "toaster2shell.com",
       "score": 100,
       "why": "shell-pattern",
@@ -58,14 +74,6 @@
       "tech": null,
       "title": "telnet2shell.xyz \u2014 Coming Soon",
       "status": "stirring"
-    },
-    {
-      "domain": "everything2shell.us",
-      "score": 90,
-      "why": "shell-pattern",
-      "tech": null,
-      "title": "Everything2Shell: the last vulnerability name you will ever need",
-      "status": "cracking"
     },
     {
       "domain": "goleak.click",
