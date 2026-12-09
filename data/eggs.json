@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T06:09:41+00:00",
+  "generated": "2026-12-09T03:49:59+00:00",
   "window": "last 10 days of public new-domain registrations",
   "count": 10,
   "eggs": [
@@ -34,6 +34,14 @@
       "tech": null,
       "title": "",
       "status": "quiet"
+    },
+    {
+      "domain": "jll2shell.com",
+      "score": 100,
+      "why": "shell-pattern",
+      "tech": null,
+      "title": "A Brand New Domain!",
+      "status": "stirring"
     },
     {
       "domain": "math2shell.io",
@@ -74,14 +82,6 @@
       "tech": null,
       "title": "telnet2shell.xyz \u2014 Coming Soon",
       "status": "stirring"
-    },
-    {
-      "domain": "goleak.click",
-      "score": 60,
-      "why": "genre-suffix",
-      "tech": "go",
-      "title": "",
-      "status": "quiet"
     }
   ],
   "note": "Egg shells: brand-shaped domains, registered but not yet hatched. Squatters or researchers \u2014 the incubator does not judge. Statuses: quiet (no site), parking (squatter holding pen), stirring (site says something), cracking (vuln language \u2014 about to hatch)."
