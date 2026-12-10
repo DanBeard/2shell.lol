@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T03:49:59+00:00",
+  "generated": "2026-12-10T07:44:11+00:00",
   "window": "last 10 days of public new-domain registrations",
   "count": 10,
   "eggs": [
@@ -60,7 +60,7 @@
       "status": "cracking"
     },
     {
-      "domain": "rmm2shell.com",
+      "domain": "pqc2shell.com",
       "score": 100,
       "why": "shell-pattern",
       "tech": null,
@@ -68,12 +68,12 @@
       "status": "quiet"
     },
     {
-      "domain": "toaster2shell.com",
+      "domain": "rmm2shell.com",
       "score": 100,
       "why": "shell-pattern",
       "tech": null,
-      "title": "Toaster2Shell (CVE-2026-CRUMB)",
-      "status": "cracking"
+      "title": "",
+      "status": "quiet"
     },
     {
       "domain": "telnet2shell.xyz",
