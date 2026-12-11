@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-10T07:44:11+00:00",
+  "generated": "2026-12-11T09:18:43+00:00",
   "window": "last 10 days of public new-domain registrations",
-  "count": 10,
+  "count": 11,
   "eggs": [
     {
       "domain": "aleks2shell.com",
@@ -18,6 +18,14 @@
       "tech": null,
       "title": "",
       "status": "quiet"
+    },
+    {
+      "domain": "dbt2shell.com",
+      "score": 100,
+      "why": "shell-pattern",
+      "tech": null,
+      "title": "A Brand New Domain!",
+      "status": "stirring"
     },
     {
       "domain": "django4shell.net",
