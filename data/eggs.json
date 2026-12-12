@@ -1,24 +1,8 @@
 {
-  "generated": "2026-12-11T09:18:43+00:00",
+  "generated": "2026-12-12T09:47:21+00:00",
   "window": "last 10 days of public new-domain registrations",
-  "count": 11,
+  "count": 10,
   "eggs": [
-    {
-      "domain": "aleks2shell.com",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": null,
-      "title": "aleks2shell \u00b7 CVE-2010-60001",
-      "status": "cracking"
-    },
-    {
-      "domain": "chrome2shell.com",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": null,
-      "title": "",
-      "status": "quiet"
-    },
     {
       "domain": "dbt2shell.com",
       "score": 100,
@@ -82,6 +66,14 @@
       "tech": null,
       "title": "",
       "status": "quiet"
+    },
+    {
+      "domain": "tfstate2shell.com",
+      "score": 100,
+      "why": "shell-pattern",
+      "tech": null,
+      "title": "TFState2Shell",
+      "status": "stirring"
     },
     {
       "domain": "telnet2shell.xyz",
