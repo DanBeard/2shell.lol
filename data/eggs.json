@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-14T08:04:15+00:00",
+  "generated": "2026-12-15T14:12:52+00:00",
   "window": "last 10 days of public new-domain registrations",
-  "count": 10,
+  "count": 7,
   "eggs": [
     {
       "domain": "dbt2shell.com",
@@ -36,22 +36,6 @@
       "status": "stirring"
     },
     {
-      "domain": "math2shell.io",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": null,
-      "title": "AHA!",
-      "status": "stirring"
-    },
-    {
-      "domain": "plc2shell.com",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": null,
-      "title": "PLC2Shell: Pre-Auth RCE in CODESYS Control Runtime | Limes Security",
-      "status": "cracking"
-    },
-    {
       "domain": "pqc2shell.com",
       "score": 100,
       "why": "shell-pattern",
@@ -73,14 +57,6 @@
       "why": "shell-pattern",
       "tech": null,
       "title": "TFState2Shell",
-      "status": "stirring"
-    },
-    {
-      "domain": "telnet2shell.xyz",
-      "score": 95,
-      "why": "shell-pattern",
-      "tech": null,
-      "title": "telnet2shell.xyz \u2014 Coming Soon",
       "status": "stirring"
     }
   ],
