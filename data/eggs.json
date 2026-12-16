@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-15T14:12:52+00:00",
+  "generated": "2026-12-16T08:43:37+00:00",
   "window": "last 10 days of public new-domain registrations",
-  "count": 7,
+  "count": 6,
   "eggs": [
     {
       "domain": "dbt2shell.com",
@@ -9,14 +9,6 @@
       "why": "shell-pattern",
       "tech": null,
       "title": "A Brand New Domain!",
-      "status": "stirring"
-    },
-    {
-      "domain": "django4shell.net",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": "django",
-      "title": "Django4Shell | Upwind",
       "status": "stirring"
     },
     {
