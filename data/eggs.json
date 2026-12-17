@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-17T00:23:09+00:00",
+  "generated": "2026-12-17T22:17:09+00:00",
   "window": "last 10 days of public new-domain registrations",
-  "count": 6,
+  "count": 4,
   "eggs": [
     {
       "domain": "dbt2shell.com",
@@ -10,14 +10,6 @@
       "tech": null,
       "title": "A Brand New Domain!",
       "status": "stirring"
-    },
-    {
-      "domain": "encryption2shell.com",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": null,
-      "title": "",
-      "status": "quiet"
     },
     {
       "domain": "jll2shell.com",
@@ -29,14 +21,6 @@
     },
     {
       "domain": "pqc2shell.com",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": null,
-      "title": "",
-      "status": "quiet"
-    },
-    {
-      "domain": "rmm2shell.com",
       "score": 100,
       "why": "shell-pattern",
       "tech": null,
