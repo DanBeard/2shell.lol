@@ -1,18 +1,10 @@
 {
-  "generated": "2026-12-17T22:17:09+00:00",
+  "generated": "2026-12-18T22:13:09+00:00",
   "window": "last 10 days of public new-domain registrations",
-  "count": 4,
+  "count": 3,
   "eggs": [
     {
       "domain": "dbt2shell.com",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": null,
-      "title": "A Brand New Domain!",
-      "status": "stirring"
-    },
-    {
-      "domain": "jll2shell.com",
       "score": 100,
       "why": "shell-pattern",
       "tech": null,
