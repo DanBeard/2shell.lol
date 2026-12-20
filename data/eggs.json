@@ -1,16 +1,8 @@
 {
-  "generated": "2026-12-19T21:30:23+00:00",
+  "generated": "2026-12-20T21:47:42+00:00",
   "window": "last 10 days of public new-domain registrations",
-  "count": 2,
+  "count": 1,
   "eggs": [
-    {
-      "domain": "dbt2shell.com",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": null,
-      "title": "A Brand New Domain!",
-      "status": "stirring"
-    },
     {
       "domain": "tfstate2shell.com",
       "score": 100,
