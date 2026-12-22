@@ -1,16 +1,7 @@
 {
-  "generated": "2026-12-22T00:50:57+00:00",
+  "generated": "2026-12-22T23:21:24+00:00",
   "window": "last 10 days of public new-domain registrations",
-  "count": 1,
-  "eggs": [
-    {
-      "domain": "tfstate2shell.com",
-      "score": 100,
-      "why": "shell-pattern",
-      "tech": null,
-      "title": "TFState2Shell",
-      "status": "stirring"
-    }
-  ],
+  "count": 0,
+  "eggs": [],
   "note": "Egg shells: brand-shaped domains, registered but not yet hatched. Squatters or researchers \u2014 the incubator does not judge. Statuses: quiet (no site), parking (squatter holding pen), stirring (site says something), cracking (vuln language \u2014 about to hatch)."
 }
