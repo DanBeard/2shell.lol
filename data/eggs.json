@@ -1,7 +1,16 @@
 {
-  "generated": "2026-12-25T23:04:28+00:00",
+  "generated": "2026-12-26T22:07:39+00:00",
   "window": "last 10 days of public new-domain registrations",
-  "count": 0,
-  "eggs": [],
+  "count": 1,
+  "eggs": [
+    {
+      "domain": "pythonpipe.com",
+      "score": 70,
+      "why": "genre-suffix",
+      "tech": "python",
+      "title": "",
+      "status": "quiet"
+    }
+  ],
   "note": "Egg shells: brand-shaped domains, registered but not yet hatched. Squatters or researchers \u2014 the incubator does not judge. Statuses: quiet (no site), parking (squatter holding pen), stirring (site says something), cracking (vuln language \u2014 about to hatch)."
 }
